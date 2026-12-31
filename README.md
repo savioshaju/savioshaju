@@ -1,77 +1,39 @@
-## Hi there 👋
+# Savio Shaju
 
-I'm **Savio**, a Computer Science Engineering student passionate about creating modern, responsive web applications. I'm currently focused on frontend development and exploring the world of AI/ML.
+I’m a Computer Science and Engineering undergraduate at Saintgits College of Engineering, Kottayam. I build full-stack web applications and machine learning systems for speech and computer vision.
 
-<!--
-**savioshaju/savioshaju** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+**B.Tech. in Computer Science and Engineering · 8.91/10 CGPA · Expected May 2027**
 
----
+[Portfolio](https://savio-shaju-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/savio-shaju-81058528a)
 
-### 🔭 I’m currently working on:
-- React-based web apps for learning and experimentation
-- Improving UI/UX design and responsive layouts
-- Learning backend integration for full-stack development
+## Technical skills
 
-### 🌱 I’m currently learning:
-- `React` and component-based architecture
-- Basics of `Python` for scripting and ML foundations
-- Concepts of `Machine Learning` and data handling
+- **Programming and data:** Python, JavaScript, C, SQL, MySQL, MongoDB
+- **Web development:** React, Redux Toolkit, Node.js, Express.js, REST APIs, HTML, CSS, Tailwind CSS, Vite, Git and GitHub
+- **Speech and machine learning:** PyTorch, Librosa, MFCCs, HuBERT, WavLM, DistilBERT, RoBERTa, CNNs, BiLSTMs, and attention
+- **Computer vision:** OpenCV, YOLOv8, and MediaPipe (ASL team project)
 
-### 👯 I’m looking to collaborate on:
-- Frontend projects
-- Beginner-friendly full-stack or AI/ML projects
-- Clean UI/UX interfaces with real-world use
+## Research and experience
 
-### 🤔 I’m looking for help with:
-- API integration and backend logic
-- JavaScript optimization and performance
-- Model deployment in ML (when I get there 😅)
+- **Research Intern, LTRC, IIIT Hyderabad (Jun–Sep 2026).** Developed a post-editing module that adjusts the wording of Malayalam translations to restore emphasis from the original English speech. Reviewed English–Malayalam text pairs and labeled whether the translation preserved the original meaning and emphasis.
+- **AI Virtual Intern, Infosys Springboard (Sep–Nov 2025).** Built Safety Eye, a real-time PPE detection system with automated email alerts, and evaluated detection using precision, recall, and mAP.
+- **Software Developer Intern, Fourve Dimension (Jul–Aug 2025).** Implemented features on the company’s website for visitors and site owners.
 
-### 💬 Ask me about:
-- `HTML5`, `CSS3`, `JavaScript`, `React`
-- `C` and `Java` basics
-- Version control and GitHub workflows
+## Selected projects
 
-### 📫 How to reach me:
-- GitHub: [github.com/savioshaju](https://github.com/savioshaju)  
-- LinkedIn: [linkedin.com/in/savio-shaju-81058528a](https://www.linkedin.com/in/savio-shaju-81058528a)
+| Project | Contribution |
+| --- | --- |
+| Multimodal Emotion Recognition | Built and evaluated speech-only, text-only, and speech–text fusion pipelines end to end. |
+| Accent ID | Built a native-language identification pipeline for Indian English speech, comparing MFCC and HuBERT features and building an inference demo. |
+| Safety Eye | Built an end-to-end YOLOv8 pipeline for PPE detection and automated email alerts. |
+| ASL Interpreter | Built the Text-to-Sign module, which sequences animations on a 3D avatar for ASL playback. |
+| PlanIt | Contributed to the React frontend and MySQL database of a team-built event management application. |
+| Turf Booking | Built a personal full-stack booking application with authentication, slot management, and admin controls. |
 
-### ⚡ Fun fact:
-I spend more time perfecting UI than choosing variable names.
+[See the full project collection](https://savio-shaju-portfolio.vercel.app/#projects).
 
----
+## Achievements and coursework
 
-## 🚀 My Technical Skills
-
-### 💻 Programming Languages  
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python%20(basic)-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### 🌐 Web Development  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-### 🔧 Tools & Platforms  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-
----
-
-## Profile Trophy
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=savioshaju&show_icons=true&hide_border=true&count_private=true&theme=tokyonight&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=savioshaju&theme=tokyonight&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=savioshaju&layout=compact&hide_border=true&theme=tokyonight&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9)
-
-![GitHub Trophies](https://github-profile-trophy-tawny.vercel.app/?username=savioshaju&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1)
-
-
-_“Consistency over perfection — always building, always learning.”_
+- GATE 2026 qualified in Computer Science.
+- Second place at the NEXATHON online hackathon and top 10 in a Saintgits coding competition.
+- **Coursework:** Deep Learning (IIT Ropar, Jul–Dec 2026), Introduction to Internet of Things (Jan–Apr 2025), Machine Learning for Engineering and Science Applications (Jan–Apr 2026), and Internet of Things: Design Concepts and Use Cases (Jul–Dec 2025).
